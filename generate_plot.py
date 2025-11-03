@@ -1,6 +1,9 @@
 # File: generate_plot.py
 # Purpose: To create an interactive graph and save it as an HTML file.
 
+# 1. Import necessary libraries
+# If you don't have plotly installed, uncomment the next line to install it
+# !pip install plotly pandas
 import plotly.express as px
 import pandas as pd
 
